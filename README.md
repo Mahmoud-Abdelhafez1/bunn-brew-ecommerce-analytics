@@ -5,6 +5,8 @@
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-DDL%20%26%20Views-CC2927.svg)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib%20%26%20Seaborn-Dashboards-orange.svg)
 
+**Interactive Case Study:** [View on Portfolio Website](https://mahmoud-abdelhafez1.github.io/mahmoud-portfolio/projects/bunn-brew-analytics.html)
+
 ---
 
 ## 1. Project Overview
